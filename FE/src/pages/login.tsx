@@ -97,7 +97,7 @@ export default function LoginPage() {
       await login(email, password)
       navigate("/drawings", { replace: true })
     } catch {
-      setError("Login failed. Check your credentials.")
+      setError("username/password incorrect.")
     } finally {
       setLoading(false)
     }
