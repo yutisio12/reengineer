@@ -45,7 +45,7 @@ export default function DrawingCreatePage() {
       showToast("success!", "Drawing Registered!")
       navigate("/drawings")
     } catch {
-      showToast("error", "Failed to create drawing!")
+      showToast("error", "Failed to create drawing register!")
     }
   }
 
