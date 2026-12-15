@@ -13,7 +13,7 @@ import { TransmitDto } from './dto/transmit.dto';
 export class TransmitController {
   constructor(private transmitService: TransmitService) {}
 
-  @ApiOperation({ summary: 'Get drawings available for transmittal' })
+  @ApiOperation({ summary: 'Get drawing available for transmittal' })
   @Get('drawings/transmittable')
   getTransmittable() {
     return this.transmitService.getTransmittableDrawings();
