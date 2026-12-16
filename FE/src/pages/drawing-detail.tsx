@@ -163,7 +163,7 @@ function EditDrawingModal({
       showToast("success", "Drawing updated")
       onClose()
     } catch {
-      showToast("error", "Failed to update drawing")
+      showToast("error", "Failed to update")
     }
   }
 
